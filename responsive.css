@@ -1,0 +1,277 @@
+/* ==========================================================================
+   LINGUA AI - Responsive Media Queries & Mobile Optimizations
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Navigation */
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border-subtle);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    gap: 20px;
+    box-shadow: var(--shadow-xl);
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition-normal), opacity var(--transition-normal);
+  }
+
+  .nav-menu.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
+    width: 100%;
+    padding: 6px 0;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    padding: 40px 0 30px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-hero-primary, .btn-hero-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-stats-ribbon {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 12px;
+    padding: 18px;
+  }
+
+  /* Translator Workspace */
+  .workspace-toolbar-top {
+    grid-template-columns: 1fr auto 1fr;
+    padding: 10px 12px;
+  }
+
+  .lang-selector-btn {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .lang-selector-btn .lang-name {
+    max-width: 85px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .swap-btn {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+
+  .workspace-panels {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .panel-divider {
+    display: none;
+  }
+
+  .source-panel {
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 18px 16px;
+    min-height: 200px;
+  }
+
+  .target-panel {
+    padding: 18px 16px;
+    min-height: 200px;
+  }
+
+  .source-textarea, .target-output-area {
+    font-size: 1.05rem;
+    min-height: 160px;
+  }
+
+  .panel-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .workspace-footer {
+    flex-direction: column-reverse;
+    gap: 16px;
+    align-items: stretch;
+    padding: 16px;
+  }
+
+  .btn-translate-main {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .auto-translate-control {
+    justify-content: space-between;
+  }
+
+  /* Daily Word */
+  .daily-word-card {
+    padding: 20px;
+  }
+
+  .daily-word-title {
+    font-size: 1.7rem;
+  }
+
+  .daily-word-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .daily-word-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .daily-btn, .daily-shuffle-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* History & Favorites */
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .history-toolbar {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input-wrapper {
+    width: 100%;
+  }
+
+  .history-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Steps & Features */
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-card {
+    padding: 24px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  /* Modal on Mobile */
+  .modal-overlay {
+    padding: 12px;
+  }
+
+  .modal-content {
+    max-height: 90vh;
+  }
+
+  .modal-search-box, .modal-popular-section, .modal-list-scroll {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.85rem;
+  }
+
+  .hero-floating-greetings {
+    gap: 8px;
+  }
+
+  .greeting-bubble {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .lang-selector-btn .lang-name {
+    max-width: 60px;
+  }
+
+  .toast-container {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .toast {
+    max-width: 100%;
+  }
+}

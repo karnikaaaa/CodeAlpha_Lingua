@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <title>LINGUA AI – Your World, Without Language Barriers</title>
+  <meta name="description" content="Break language barriers with LINGUA AI. Fast, intelligent translation across 100+ languages with voice output, auto-detection, translation history, and cultural vocabulary.">
+  <meta name="keywords" content="translation, language translator, AI translator, multilingual, speech synthesis, language learning, free translator">
+  <meta name="author" content="LINGUA AI">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <meta name="theme-color" content="#4F46E5">
+
+  <!-- OpenGraph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LINGUA AI – Your World, Without Language Barriers">
+  <meta property="og:description" content="Modern AI-powered language translation across 100+ languages with voice synthesis, auto-detection, and translation history.">
+  <meta property="og:image" content="./assets/favicon.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <!-- Ambient Glow & Grid -->
+  <div class="ambient-glow" aria-hidden="true">
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+  </div>
+  <div class="grid-pattern" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="brand-logo" aria-label="LINGUA AI Home">
+        <div class="logo-badge">文</div>
+        <span>LINGUA<span class="gradient-text">AI</span></span>
+        <span class="brand-tag">v2.0</span>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#translator-workspace" class="nav-link">Translate</a>
+        <a href="#daily-word" class="nav-link">Word of the Day</a>
+        <a href="#history" class="nav-link">History</a>
+        <a href="#favorites" class="nav-link">Favorites</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <!-- Action Controls -->
+      <div class="header-actions">
+        <button id="theme-toggle-btn" class="theme-toggle-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+
+        <a href="#translator-workspace" class="header-cta-btn">
+          <span>Start Translating</span>
+          <span>→</span>
+        </a>
+
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="hero-pill-badge">
+          <span class="pulse-dot"></span>
+          <span>Intelligent Neural Translation Platform</span>
+        </div>
+
+        <h1 class="hero-title">
+          Every Language.<br>
+          <span class="gradient-text">One Connection.</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Break language barriers with intelligent, effortless translation. Connect seamlessly across 100+ languages with voice synthesis, instant auto-detection, and smart vocabulary.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#translator-workspace" class="btn-hero-primary">
+            <span>Start Translating Now</span>
+            <span>⚡</span>
+          </a>
+          <a href="#daily-word" class="btn-hero-secondary">
+            <span>Explore Daily Vocabulary</span>
+            <span>✨</span>
+          </a>
+        </div>
+
+        <!-- Floating Language Greetings Visual -->
+        <div class="hero-floating-greetings" aria-label="Multilingual Greetings">
+          <div class="greeting-bubble">🇺🇸 Hello</div>
+          <div class="greeting-bubble">🇮🇳 नमस्ते</div>
+          <div class="greeting-bubble">🇪🇸 Hola</div>
+          <div class="greeting-bubble">🇫🇷 Bonjour</div>
+          <div class="greeting-bubble">🇯🇵 こんにちは</div>
+          <div class="greeting-bubble">🇸🇦 مرحبا</div>
+          <div class="greeting-bubble">🇩🇪 Guten Tag</div>
+          <div class="greeting-bubble">🇮🇹 Ciao</div>
+          <div class="greeting-bubble">🇧🇷 Olá</div>
+          <div class="greeting-bubble">🇷🇺 Привет</div>
+          <div class="greeting-bubble">🇨🇳 你好</div>
+          <div class="greeting-bubble">🇰🇷 안녕하세요</div>
+        </div>
+
+        <!-- Stats Ribbon -->
+        <div class="hero-stats-ribbon">
+          <div class="stat-item">
+            <span class="stat-number">100+</span>
+            <span class="stat-label">World Languages</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">&lt; 0.4s</span>
+            <span class="stat-label">Neural Translation Speed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Free &amp; Client-Side Privacy</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">Zero</span>
+            <span class="stat-label">Setup or API Key Needed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSLATOR WORKSPACE -->
+    <section class="container" id="translator-workspace">
+      <!-- Quick Language Pair Shortcuts -->
+      <div class="quick-pairs-section">
+        <div class="quick-pairs-header">
+          <span class="quick-pairs-title">⚡ Quick Language Shortcuts</span>
+        </div>
+        <div class="quick-pairs-container" id="quick-pairs-container">
+          <!-- Populated by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Main Translation Workspace Card -->
+      <div class="workspace-wrapper">
+        <!-- Top Toolbar: Language Selectors & Swap -->
+        <div class="workspace-toolbar-top">
+          <!-- Source Language -->
+          <button id="source-lang-btn" class="lang-selector-btn" aria-haspopup="dialog" aria-label="Select source language">
+            <span class="lang-flag">✨</span>
+            <span class="lang-name">Auto Detect</span>
+            <span class="dropdown-chevron">▼</span>
+          </button>
+
+          <!-- Swap Languages -->
+          <div class="swap-btn-container">
+            <button id="swap-lang-btn" class="swap-btn" title="Swap Languages (Ctrl+Shift+X)" aria-label="Swap source and target languages">
+              ⇄
+            </button>
+          </div>
+
+          <!-- Target Language -->
+          <button id="target-lang-btn" class="lang-selector-btn" aria-haspopup="dialog" aria-label="Select target language">
+            <span class="lang-flag">🇮🇳</span>
+            <span class="lang-name">Hindi</span>
+            <span class="dropdown-chevron">▼</span>
+          </button>
+        </div>
+
+        <!-- Split Translation Workspace Panels -->
+        <div class="workspace-panels">
+          <div class="panel-divider" aria-hidden="true"></div>
+
+          <!-- Source Panel -->
+          <div class="source-panel">
+            <textarea 
+              id="source-textarea" 
+              class="source-textarea" 
+              placeholder="Enter the text you want to translate..."
+              maxlength="5000"
+              spellcheck="true"
+              aria-label="Source text input"></textarea>
+
+            <div class="panel-toolbar">
+              <div class="tool-actions-left">
+                <button id="paste-source-btn" class="tool-btn" title="Paste text from clipboard">
+                  📋 Paste
+                </button>
+                <button id="sample-text-btn" class="tool-btn" title="Insert a sample sentence">
+                  💡 Try Example
+                </button>
+                <button id="listen-source-btn" class="tool-btn" title="Listen to source text">
+                  🔊 Listen
+                </button>
+                <button id="clear-source-btn" class="tool-btn" title="Clear input text">
+                  ✕ Clear
+                </button>
+              </div>
+              <div class="tool-actions-right">
+                <span id="source-char-count" class="char-counter">0 / 5,000</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Target Panel -->
+          <div class="target-panel" id="target-result-card">
+            <!-- Metadata badges (auto-detected, provider) -->
+            <div class="workspace-meta-bar">
+              <span id="detected-lang-badge" class="meta-badge detected-badge" style="display: none;">
+                ✨ Auto-detected: English
+              </span>
+              <span id="provider-badge" class="meta-badge provider-badge" style="display: none;">
+                Engine: MyMemory API
+              </span>
+            </div>
+
+            <!-- Output Area -->
+            <div class="target-output-wrapper">
+              <!-- Empty State -->
+              <div id="target-empty-state" class="target-empty-state">
+                <div class="empty-state-icon">🌐</div>
+                <div class="empty-state-text">
+                  Your translated text will appear here.<br>Type in the left box or pick a quick shortcut.
+                </div>
+              </div>
+
+              <!-- Shimmer Loading Skeleton -->
+              <div id="target-loading-state" class="target-loading-state">
+                <div class="skeleton-line w-80"></div>
+                <div class="skeleton-line w-60"></div>
+                <div class="skeleton-line w-90"></div>
+              </div>
+
+              <!-- Actual Translated Text Display -->
+              <div id="target-output-area" class="target-output-area" style="display: none;" role="region" aria-live="polite"></div>
+            </div>
+
+            <!-- Target Panel Toolbar -->
+            <div class="panel-toolbar">
+              <div class="tool-actions-left">
+                <button id="copy-target-btn" class="tool-btn" title="Copy translated text (Ctrl+Shift+C)">
+                  📋 Copy
+                </button>
+                <button id="listen-target-btn" class="tool-btn" title="Listen to translation">
+                  🔊 Listen
+                </button>
+                <button id="share-target-btn" class="tool-btn" title="Share translation">
+                  🔗 Share
+                </button>
+                <button id="download-target-btn" class="tool-btn" title="Download as .txt">
+                  📥 Download
+                </button>
+                <button id="favorite-target-btn" class="tool-btn" title="Bookmark in Favorites">
+                  ★ Favorite
+                </button>
+              </div>
+              <div class="tool-actions-right">
+                <span id="target-char-count" class="char-counter">0 characters</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Workspace Footer Controls -->
+        <div class="workspace-footer">
+          <div class="auto-translate-control">
+            <label class="switch" for="auto-translate-toggle">
+              <input type="checkbox" id="auto-translate-toggle">
+              <span class="slider"></span>
+            </label>
+            <span>Instant Auto-Translate as you type</span>
+          </div>
+
+          <button id="translate-btn" class="btn-translate-main">
+            <span class="btn-spinner"></span>
+            <span class="btn-label">
+              <span>Translate Now</span>
+              <span>⚡</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAILY VOCABULARY SECTION -->
+    <section class="container daily-word-section" id="daily-word">
+      <div id="daily-word-card" class="daily-word-card">
+        <!-- Populated dynamically by dailyWord.js -->
+      </div>
+    </section>
+
+    <!-- TRANSLATION HISTORY SECTION -->
+    <section class="container history-section" id="history">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">Translation History</h2>
+          <p class="section-subtitle">Easily access, reuse, or search your previous translations.</p>
+        </div>
+        <div class="history-toolbar">
+          <div class="search-input-wrapper">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="history-search-input" placeholder="Search history..." aria-label="Search translation history">
+          </div>
+          <button id="clear-history-btn" class="btn-danger-outline" title="Clear all history">
+            Clear All History
+          </button>
+        </div>
+      </div>
+
+      <div id="history-empty" class="empty-history-box" style="display: none;">
+        <div class="empty-history-icon">📜</div>
+        <h3>No translation history yet</h3>
+        <p>Translations you perform will be saved here automatically.</p>
+      </div>
+
+      <div id="history-list" class="history-grid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </section>
+
+    <!-- FAVORITES SECTION -->
+    <section class="container history-section" id="favorites">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">⭐ Bookmarked Favorites</h2>
+          <p class="section-subtitle">Important translations and saved phrases for quick offline reference.</p>
+        </div>
+        <div class="history-toolbar">
+          <button id="export-favorites-btn" class="tool-btn" title="Export as JSON file">
+            📥 Export JSON
+          </button>
+          <button id="clear-favorites-btn" class="btn-danger-outline" title="Clear all favorites">
+            Clear Favorites
+          </button>
+        </div>
+      </div>
+
+      <div id="favorites-empty" class="empty-history-box" style="display: none;">
+        <div class="empty-history-icon">⭐</div>
+        <h3>No favorites saved yet</h3>
+        <p>Click the star button on any translation to save it to your bookmarks.</p>
+      </div>
+
+      <div id="favorites-list" class="history-grid">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works-section" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">How LINGUA AI Works</h2>
+        <p class="section-subtitle">Three effortless steps to connect across any language barrier.</p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3 class="step-title">Enter Your Text</h3>
+            <p class="step-description">
+              Type, paste from clipboard, or pick a sample phrase. Our auto-detection system instantly recognizes scripts and languages.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3 class="step-title">Select Languages</h3>
+            <p class="step-description">
+              Choose from over 100+ global languages with native names and flags, or use our quick one-click language shortcuts.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3 class="step-title">Listen, Copy &amp; Share</h3>
+            <p class="step-description">
+              Get fast neural translations. Listen with natural voice output, download as text, or bookmark in your personal favorites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY LINGUA AI / FEATURES SECTION -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div style="text-align: center; max-width: 650px; margin: 0 auto;">
+          <h2 class="section-title">Why Choose LINGUA AI?</h2>
+          <p class="section-subtitle">Engineered for students, travellers, creators, and international professionals.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">⚡</div>
+            <h3 class="feature-title">Lightning-Fast Translation</h3>
+            <p class="feature-desc">Sub-second neural translation powered by robust multi-provider architecture with automatic fallback.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">✨</div>
+            <h3 class="feature-title">Smart Auto-Detection</h3>
+            <p class="feature-desc">Intelligent script and heuristic analysis automatically detects whether you're typing Hindi, Spanish, Japanese, or Arabic.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🔊</div>
+            <h3 class="feature-title">Multi-Lingual Voice Output</h3>
+            <p class="feature-desc">Hear accurate native pronunciation using the Web Speech Synthesis API with customized locale matching.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">💾</div>
+            <h3 class="feature-title">Persistent History &amp; Favorites</h3>
+            <p class="feature-desc">All your translations are safely stored in browser LocalStorage. No database, zero tracking, total privacy.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">📖</div>
+            <h3 class="feature-title">Daily Cultural Vocabulary</h3>
+            <p class="feature-desc">Discover untranslatable gems like Ikigai, Saudade, Fernweh, and Jugaad every single day.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🌐</div>
+            <h3 class="feature-title">100% Free &amp; Open</h3>
+            <p class="feature-desc">Zero paywalls, zero subscription tiers, and seamless GitHub Pages deployment straight out of the box.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-text">
+            <h2>Building Connections, Not Just Translations</h2>
+            <p>
+              LINGUA AI was built on the fundamental belief that language should never be an obstacle to human connection, education, empathy, or collaboration.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-row">
+                <span class="highlight-check">✓</span>
+                <span>Privacy-first architecture: All history stays in your browser</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-check">✓</span>
+                <span>Reliable multi-engine fallback for zero downtime</span>
+              </div>
+              <div class="highlight-row">
+                <span class="highlight-check">✓</span>
+                <span>Fully responsive and accessible across all devices</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual-box">
+            <div class="quote-text">
+              "Language is the bridge connecting diverse cultures, sparking shared understanding and empowering global collaboration."
+            </div>
+            <div class="quote-author">— LINGUA AI Mission</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo" aria-label="LINGUA AI Home">
+            <div class="logo-badge">文</div>
+            <span>LINGUA<span class="gradient-text">AI</span></span>
+          </a>
+          <p>
+            Your World, Without Language Barriers. An intelligent, privacy-friendly translation platform engineered for smooth global communication.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#translator-workspace">Translator</a></li>
+            <li><a href="#daily-word">Daily Word</a></li>
+            <li><a href="#history">History</a></li>
+            <li><a href="#favorites">Favorites</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Features</h4>
+          <ul class="footer-links">
+            <li><a href="#features">Voice Synthesis</a></li>
+            <li><a href="#features">Smart Detection</a></li>
+            <li><a href="#features">100+ Languages</a></li>
+            <li><a href="#features">Offline Storage</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Productivity</h4>
+          <ul class="footer-links">
+            <li><button id="shortcuts-help-btn">⌨️ Keyboard Shortcuts</button></li>
+            <li><a href="#about">About Project</a></li>
+            <li><a href="https://github.com" target="_blank" rel="noopener">GitHub Repository</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LINGUA AI. All rights reserved.</div>
+        <div>Made with ❤️ for a connected world.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+
+  <!-- Searchable Language Selection Modal -->
+  <div class="modal-overlay" id="lang-modal" role="dialog" aria-modal="true" aria-labelledby="lang-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="lang-modal-title">Select Language</h3>
+        <button class="modal-close-btn" id="lang-modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+
+      <div class="modal-search-box">
+        <input type="text" id="lang-search-input" placeholder="Search language by name or code (e.g. Hindi, Spanish, ja)..." autocomplete="off">
+      </div>
+
+      <div class="modal-popular-section">
+        <div class="modal-section-label">Popular Languages</div>
+        <div class="modal-popular-grid" id="lang-popular-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <div class="modal-list-scroll" id="lang-full-list">
+        <!-- 100+ Languages populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Keyboard Shortcuts Modal -->
+  <div class="modal-overlay" id="shortcuts-modal" role="dialog" aria-modal="true" aria-labelledby="shortcuts-modal-title">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="shortcuts-modal-title">Keyboard Shortcuts</h3>
+        <button class="modal-close-btn" id="shortcuts-modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div style="padding: 24px;">
+        <table class="shortcuts-table">
+          <tbody>
+            <tr>
+              <td><kbd>Ctrl</kbd> + <kbd>Enter</kbd> (or <kbd>⌘</kbd>+<kbd>Enter</kbd>)</td>
+              <td>Translate current text</td>
+            </tr>
+            <tr>
+              <td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>C</kbd></td>
+              <td>Copy translated text to clipboard</td>
+            </tr>
+            <tr>
+              <td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd></td>
+              <td>Swap source and target languages</td>
+            </tr>
+            <tr>
+              <td><kbd>Escape</kbd></td>
+              <td>Close active dialog or cancel speech playback</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

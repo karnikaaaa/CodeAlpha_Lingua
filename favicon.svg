@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="linguaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#4F46E5" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="84" height="84" rx="24" fill="url(#linguaGrad)" filter="url(#shadow)"/>
+  <!-- Elegant connected translation node glyph -->
+  <path d="M35 34 L65 34 M50 34 L50 68 M40 68 L60 68" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="48" r="4.5" fill="#38BDF8"/>
+  <circle cx="68" cy="48" r="4.5" fill="#38BDF8"/>
+  <path d="M32 48 Q50 62 68 48" stroke="#38BDF8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-dasharray="2 3"/>
+</svg>
